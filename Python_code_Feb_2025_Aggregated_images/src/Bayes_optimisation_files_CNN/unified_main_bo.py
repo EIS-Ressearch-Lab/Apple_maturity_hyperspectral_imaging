@@ -245,7 +245,7 @@ def run_trial(model_name, params_dict, dat_type, tried_params):
 # ============================================================
 # Main BO loop for each model + datatype
 # ============================================================
-for model_name in ["2D_CNN", "3D_CNN", "hybrid", "ViT"]:
+for model_name in ["hybrid", "ViT","2D_CNN", "3D_CNN"]:
 
     # Skip if model is disabled
     if not ENABLED_MODELS.get(model_name, False):
