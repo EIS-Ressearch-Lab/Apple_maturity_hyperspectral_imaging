@@ -29,7 +29,7 @@ Please reference 'Tang, Haidee (2025) Apple hyperspectral images and maturity da
 - [Specim IQ Wavelengths](#specim-iq-wavelengths)
 - [Pipeline Flowchart](#pipeline-flowchart)
 - [Script Reference (`.ipynb` and `.py` Mapping)](#script-reference-ipynb-and-py-mapping)
-- [Ignored / Auxiliary Folders & Files](#ignored--auxiliary-folders--files)
+
 
 ---
 
