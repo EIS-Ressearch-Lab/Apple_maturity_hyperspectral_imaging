@@ -2,7 +2,7 @@
 
 This repository contains the data-cleaning, hyperspectral image segmentation/aggregation, dataset-splitting, deep-learning training, Bayesian hyperparameter optimisation, model evaluation, and explainability (SHAP) pipeline for predicting apple maturity traits (**Brix**, **Firmness**, and **Starch**) from **Specim IQ** hyperspectral images across three harvest seasons/regions (**NZ2023**, **NZ2024**, and **UK2024**).
 
-> **Directory Layout Note:** All primary numbered `.ipynb` notebooks and `.py` scripts reside directly in the root of this folder (there is no `src/` subdirectory). Likewise, there is no top-level `bayes optimisation results/` folder or standalone `wavelengths list` file in this directory: Bayesian optimisation scripts and results reside in [`11.Bays_real_code_2_sideA.py`](11.Bays_real_code_2_sideA.py) and [`YuanLiu_Code/Code/Bayes_optimisation_files_CNN/`](YuanLiu_Code/Code/Bayes_optimisation_files_CNN/), and the 204 Specim IQ wavebands (`397.32 nm` – `1003.58 nm`) are defined inline in [`13.Plot_mean_spectra.ipynb`](13.Plot_mean_spectra.ipynb).
+> **Directory Layout Note:** All primary numbered `.ipynb` notebooks and `.py` scripts reside directly in the `src/` subdirectory. Bayesian optimisation scripts and results reside in [`11.Bays_real_code_2_sideA.py`](11.Bays_real_code_2_sideA.py) and [`Bayes_optimisation_files_CNN/`](Bayes_optimisation_files_CNN/), and the 204 Specim IQ wavebands (`397.32 nm` – `1003.58 nm`) are defined inline in [`13.Plot_mean_spectra.ipynb`](13.Plot_mean_spectra.ipynb) and in the Wavelength list.
 
 
 
