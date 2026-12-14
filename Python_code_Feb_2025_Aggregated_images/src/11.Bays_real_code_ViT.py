@@ -81,11 +81,11 @@ def load_data(data_type):
     if data_type == 'brix':
         spectral_path = '/media/2tbdisk3/data/Haidee/May_2025_spectral_img/Spectral/'
 
-        X_train = np.load(f'{training_data_path}X_train_brix_optimisation_May2025.npy')
-        y_train = np.load(f'{training_data_path}Y_train_brix_optimisation_May2025.npy')                     
+        X_train = np.load(f'{training_data_path}X_train_all_years_Brix_shuffled.npy')
+        y_train = np.load(f'{training_data_path}Y_train_all_years_Brix_shuffled.npy')                     
         X_val= np.load(f'{validation_file_path}X_validate_all_years_Brix_shuffled.npy')                 
         y_val= np.load(f'{validation_file_path}Y_validate_all_years_Brix_shuffled.npy')                
-        train_cultivars = np.load(f'{training_data_path}X_encoder_brix_optimisation_May2025.npy')   
+        train_cultivars = np.load(f'{training_data_path}X_train_all_years_Brix_encoder_shuffled.npy')   
         validate_encoder = np.load(f'{validation_file_path}X_validate_all_years_Brix_encoder_shuffled.npy')
         
 
@@ -93,12 +93,12 @@ def load_data(data_type):
         X_val = [spectral_path + file for file in X_val]
     elif data_type == 'firmness':
         spectral_path = '/media/2tbdisk3/data/Haidee/May_2025_spectral_img/Spectral/'
-
-        X_train = np.load(f'{training_data_path}X_train_firmness_optimisation_May2025.npy')
-        y_train = np.load(f'{training_data_path}Y_train_firmness_optimisation_May2025.npy')                     
+        
+        X_train = np.load(f'{training_data_path}X_train_all_years_Firmness_shuffled.npy')
+        y_train = np.load(f'{training_data_path}Y_train_all_years_Firmness_shuffled.npy')                     
         X_val= np.load(f'{validation_file_path}X_validate_all_years_Firmness_shuffled.npy')                  
         y_val= np.load(f'{validation_file_path}Y_validate_all_years_Firmness_shuffled.npy')                
-        train_cultivars = np.load(f'{training_data_path}X_encoder_firmness_optimisation_May2025.npy')   
+        train_cultivars = np.load(f'{training_data_path}X_train_all_years_Firmness_encoder_shuffled.npy')   
         validate_encoder = np.load(f'{validation_file_path}X_validate_all_years_Firmness_encoder_shuffled.npy')
         X_train = [spectral_path + file for file in X_train]
         X_val = [spectral_path + file for file in X_val]
@@ -106,11 +106,11 @@ def load_data(data_type):
     elif data_type == 'starch':
         spectral_path = '/media/2tbdisk3/data/Haidee/May_2025_spectral_img/Spectral/'
 
-        X_train = np.load(f'{training_data_path}X_train_starch_optimisation_May2025.npy')
-        y_train = np.load(f'{training_data_path}Y_train_starch_optimisation_May2025.npy')                     
+        X_train = np.load(f'{training_data_path}X_train_all_years_Starch_shuffled.npy')
+        y_train = np.load(f'{training_data_path}Y_train_all_years_Starch_shuffled.npy')                     
         X_val= np.load(f'{validation_file_path}X_validate_all_years_Starch_shuffled.npy')                  
         y_val= np.load(f'{validation_file_path}Y_validate_all_years_Starch_shuffled.npy')                
-        train_cultivars = np.load(f'{training_data_path}X_encoder_starch_optimisation_May2025.npy')   
+        train_cultivars = np.load(f'{training_data_path}X_train_all_years_Starch_encoder_shuffled.npy')   
         validate_encoder = np.load(f'{validation_file_path}X_validate_all_years_Starch_encoder_shuffled.npy')
         X_train = [spectral_path + file for file in X_train]
         X_val = [spectral_path + file for file in X_val]
